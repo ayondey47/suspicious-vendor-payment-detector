@@ -1,0 +1,31 @@
+date,vendor_name,invoice_number,amount,department,approver,payment_method
+2024-01-15,Acme Supplies Inc,INV001,1250.00,Finance,Sarah Johnson,Wire Transfer
+2024-01-16,Beta Tech Solutions,INV002,3400.00,IT,Mark Davis,ACH
+2024-01-17,Acme Supplies Inc,INV001,1250.00,Finance,Sarah Johnson,Wire Transfer
+2024-01-18,Gamma Services LLC,INV003,500.00,Operations,Linda Chen,Check
+2024-01-20,Delta Consulting,INV004,15000.00,Finance,Sarah Johnson,Wire Transfer
+2024-01-06,Weekend Vendor Co,,5000.00,IT,Mark Davis,Wire Transfer
+2024-01-07,Weekend Vendor Co,,5000.00,IT,Mark Davis,Wire Transfer
+2024-01-08,Acmee Supplies Inc,INV010,800.00,Finance,Sarah Johnson,ACH
+2024-01-09,Epsilon Systems,INV011,200.00,Operations,Linda Chen,Check
+2024-01-09,Zeta Analytics,INV012,200.00,Operations,Linda Chen,Check
+2024-01-10,Eta Logistics,INV013,12000.00,Procurement,Bob Wilson,Wire Transfer
+2024-01-11,Theta Staffing,INV014,3000.00,HR,Alice Brown,ACH
+2024-01-12,Beta Tech Solutions,INV015,2000.00,IT,Mark Davis,ACH
+2024-01-13,Beta Tech Solutions,INV016,2000.00,IT,Mark Davis,ACH
+2024-01-14,Beta Tech Solutions,INV017,2000.00,IT,Mark Davis,ACH
+2024-01-15,Beta Tech Solutions,INV018,2000.00,IT,Mark Davis,ACH
+2024-01-16,Beta Tech Solutions,INV019,2000.00,IT,Mark Davis,ACH
+2024-01-17,Iota Printing,INV020,700.00,Marketing,Carol Smith,Check
+2024-01-18,Iota Printing,INV021,700.00,Marketing,Carol Smith,Check
+2024-01-19,Kappa Consulting,,22000.00,Finance,Sarah Johnson,Wire Transfer
+2024-01-20,Kappa Consulting,,22000.00,Finance,Sarah Johnson,Wire Transfer
+2024-01-21,Lambda Tech,INV024,400.00,IT,Mark Davis,ACH
+2024-01-22,Mu Services,INV025,100.00,Operations,Linda Chen,Check
+2024-01-22,Nu Holdings,INV026,100.00,Operations,Linda Chen,Check
+2024-01-23,Xi Corp,INV027,8000.00,Finance,Sarah Johnson,Wire Transfer
+2024-01-23,Xi Corp,INV028,8000.00,Finance,Sarah Johnson,Wire Transfer
+2024-01-24,Omicron LLC,INV029,250.75,Procurement,Bob Wilson,ACH
+2024-01-25,Pi Analytics,INV030,3300.00,Finance,Sarah Johnson,ACH
+2024-01-26,Rho Systems,INV031,1800.00,IT,Mark Davis,Wire Transfer
+2024-01-27,Sigma Partners,,45000.00,Finance,Sarah Johnson,Wire Transfer
